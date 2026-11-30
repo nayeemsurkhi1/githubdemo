@@ -46,7 +46,7 @@ These engagements were delivered as part of Cognizant client work; they are expe
 
 ### Personal product engineering
 
-- **[CampusFlow College ERP](https://github.com/nayeemsurkhi1/collegeerp)** — MERN-based role-oriented ERP project. The repository is currently private, so external recruiters will not be able to inspect its source unless access is granted or a reviewed public demo is published.
+- **[CampusFlow College ERP case study](docs/campusflow-college-erp-case-study.md)** — personal MERN-based College ERP project covering four role experiences, authentication, role-scoped APIs and academic workflows. The [source repository](https://github.com/nayeemsurkhi1/collegeerp) remains private; the public case study documents its scope and limitations without exposing credentials or data.
 - **[Build Your Own X engineering portfolio](https://github.com/nayeemsurkhi1/githubdemo)** — independent systems implementations with tests and design notes.
 
 ## Engineering projects
