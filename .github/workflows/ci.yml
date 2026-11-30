@@ -7,15 +7,24 @@ on:
     branches: [master, main]
 
 jobs:
-  javascript-json-parser:
+  test-javascript-json-parser:
     runs-on: ubuntu-latest
     steps:
-      - name: Check out repository
-        uses: actions/checkout@v4
-      - name: Set up Node.js
-        uses: actions/setup-node@v4
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - name: Run JSON parser tests
+      - name: Test JSON parser
         working-directory: projects/javascript/json-parser
+        run: npm test
+
+  test-nodejs-job-queue:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Test job queue
+        working-directory: projects/nodejs/job-queue
         run: npm test
