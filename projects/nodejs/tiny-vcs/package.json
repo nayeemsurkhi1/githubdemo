@@ -1,0 +1,10 @@
+{
+  "name": "build-your-own-tiny-vcs",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A tiny content-addressed version control system built with Node.js.",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "bin": { "tiny-vcs": "./src/cli.js" },
+  "scripts": { "test": "node --test", "example": "node examples/demo.js" }
+}
