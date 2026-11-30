@@ -24,6 +24,31 @@ This repository is my hands-on engineering portfolio: implementations built from
 | Engineering quality | Automated tests, CI workflow, error handling, documented limitations |
 | Ownership and communication | Reproducible examples, architecture explanations, decision records and project documentation |
 
+## Selected client and product experience
+
+My portfolio combines enterprise delivery, independent client ownership, and hands-on product engineering. The examples below are intentionally separated so that client engagements are not confused with personal projects.
+
+### Enterprise client engagements
+
+- **Abbott** — React.js and AEM UI component delivery, dynamic forms, API integration, responsive implementation and team coordination.
+- **Mars** — Drupal multi-site experience, shared UI components, Acquia Cloud and delivery coordination.
+- **Amgen** — React-based UI enhancements, Node.js/API integration coordination and responsive enterprise web delivery.
+- **Clinique Education** — short-term UI stabilisation work covering login issues, mobile responsiveness and page-loading problems.
+
+These engagements were delivered as part of Cognizant client work; they are experience summaries, not public source-code samples.
+
+### Independent client work
+
+- **[CuraNest Wellness](https://curanestwellness.com/)** — independent personal-client website engagement. The [repository](https://github.com/nayeemsurkhi1/client-curanestwellness) documents the static front-end implementation, its consultation-to-WhatsApp flow and its current limitations. It does not claim a custom backend or persistent form processing.
+- **Qualityze** — custom WordPress website development, product enquiry workflows and PDF-related functionality.
+- **Ginni Basket** — e-commerce website work.
+- **Moneymindz / Jobmindz** — CRM, job portal and HRMS business application work.
+
+### Personal product engineering
+
+- **[CampusFlow College ERP](https://github.com/nayeemsurkhi1/collegeerp)** — MERN-based role-oriented ERP project. The repository is currently private, so external recruiters will not be able to inspect its source unless access is granted or a reviewed public demo is published.
+- **[Build Your Own X engineering portfolio](https://github.com/nayeemsurkhi1/githubdemo)** — independent systems implementations with tests and design notes.
+
 ## Engineering projects
 
 These projects are independently implemented for this portfolio. Status is explicit: **Implemented** means source and tests are committed; CI results are shown by GitHub Actions when available.
