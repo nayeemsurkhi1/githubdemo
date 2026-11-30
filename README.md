@@ -16,7 +16,7 @@ Recruiters and engineering teams should be able to inspect working code—not ju
 | Project | Area | Status | What it demonstrates |
 |---|---|---|---|
 | [JSON parser from scratch](projects/javascript/json-parser) | JavaScript / language tooling | **Completed** | Recursive-descent parsing, grammar, error reporting, automated tests |
-| Git-inspired version control | Node.js / systems | Planned | Content-addressed storage, commits, trees, refs |
+| [Tiny VCS](projects/nodejs/tiny-vcs) | Node.js / systems | **Implemented** | SHA-256 object store, blob/tree/commit objects, staging index, commit history |
 | [In-memory job queue](projects/nodejs/job-queue) | Node.js / backend | **Implemented** | FIFO execution, bounded concurrency, retries, lifecycle states, tests |
 | Mini search engine | Python | Planned | Tokenization, inverted index, ranking |
 | Retrieval-augmented assistant | AI / Python | Planned | Chunking, retrieval, evaluation, grounded answers |
@@ -29,7 +29,7 @@ Only projects marked **Completed** are represented as implemented. Planned entri
 .
 ├── projects/
 │   └── javascript/
-│   │   └── json-parser/\n│   └── nodejs/\n│       └── job-queue/
+│   │   └── json-parser/\n│   └── nodejs/\n│       ├── job-queue/\n│       └── tiny-vcs/
 │           ├── src/
 │           ├── test/
 │           ├── examples/
