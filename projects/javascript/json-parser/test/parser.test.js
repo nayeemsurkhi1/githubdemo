@@ -27,8 +27,9 @@ test("parses nested arrays and objects with whitespace", () => {
 });
 
 test("decodes valid string escapes and unicode", () => {
-  assert.equal(parseJson('"line\\nquote: \\"\\u0041"'), 'line\nquote: "A');
-  assert.equal(parseJson('"slash: \\/"'), "slash: /");
+  const input = String.raw`"line\nquote: \"\u0041"`;
+  assert.equal(parseJson(input), 'line\nquote: "A');
+  assert.equal(parseJson(String.raw`"slash: \/"`), "slash: /");
 });
 
 test("handles empty arrays and objects", () => {
@@ -52,7 +53,8 @@ test("rejects invalid JSON syntax", () => {
 });
 
 test("rejects unescaped control characters", () => {
-  assert.throws(() => parseJson('"hello\nworld"'.replace("\\n", "\n")), JsonParseError);
+  const input = '"hello' + String.fromCharCode(10) + 'world"';
+  assert.throws(() => parseJson(input), JsonParseError);
 });
 
 test("reports line and column for syntax errors", () => {
