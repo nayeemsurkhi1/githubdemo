@@ -129,7 +129,7 @@ For the other Node.js projects, run the same commands from their respective dire
 
 ## Let's talk
 
-I’m interested in **Technology Lead, Technical Lead, Engineering Lead, Senior Full-Stack Developer, and React/Node.js leadership opportunities** where I can contribute hands-on while helping a team make sound technical decisions.
+I’m interested in **Technology Lead, Technical Lead, Engineering Lead, Senior UI/Frontend Developer, React.js Developer, Full-Stack Developer, Senior Software Engineer, Software Developer, and hands-on engineering leadership opportunities**. I’m open to roles across frontend, full-stack and software engineering where I can contribute directly to implementation while bringing technical ownership, mentoring and delivery leadership.
 
 [Review my GitHub repositories](https://github.com/nayeemsurkhi1) and the working examples above. I’m happy to walk through the architecture, trade-offs, tests, and next steps for any implementation.
 
